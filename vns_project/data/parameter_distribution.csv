@@ -1,0 +1,17 @@
+﻿parameter,value,n_manuscripts,population,unit,source_id
+Frequency,1,7,Healthy participants (139 studies),Hz,SRC03
+Frequency,10,7,Healthy participants (139 studies),Hz,SRC03
+Frequency,20,6,Healthy participants (139 studies),Hz,SRC03
+Frequency,25,100,Healthy participants (139 studies),Hz,SRC03
+Frequency,30,11,Healthy participants (139 studies),Hz,SRC03
+Frequency,100,9,Healthy participants (139 studies),Hz,SRC03
+Frequency,300,1,Healthy participants (139 studies),Hz,SRC03
+Pulse width,50,1,Healthy participants (139 studies),us,SRC03
+Pulse width,100,4,Healthy participants (139 studies),us,SRC03
+Pulse width,150,2,Healthy participants (139 studies),us,SRC03
+Pulse width,200,20,Healthy participants (139 studies),us,SRC03
+Pulse width,250,38,Healthy participants (139 studies),us,SRC03
+Pulse width,300,12,Healthy participants (139 studies),us,SRC03
+Pulse width,400,2,Healthy participants (139 studies),us,SRC03
+Pulse width,450,2,Healthy participants (139 studies),us,SRC03
+Pulse width,500,11,Healthy participants (139 studies),us,SRC03

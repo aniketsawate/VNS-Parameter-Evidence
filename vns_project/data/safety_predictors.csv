@@ -1,0 +1,11 @@
+﻿parameter,beta,ci_low,ci_high,p_value,significant_at_0_05,analysis,source_id
+Age,0.001,-0.002,0.006,0.422,No,"Univariate linear regression, adverse events per person (Kim 2022 Table 4)",SRC01
+Gender (female %),0.275,-0.037,0.588,0.082,No,"Univariate linear regression, adverse events per person (Kim 2022 Table 4)",SRC01
+Number of subjects,0.001,-0.0003,0.004,0.099,No,"Univariate linear regression, adverse events per person (Kim 2022 Table 4)",SRC01
+Session duration (>= 60 min),0.151,0.049,0.252,0.004,Yes,"Univariate linear regression, adverse events per person (Kim 2022 Table 4)",SRC01
+Number of sessions (repeated),0.126,0.019,0.232,0.022,Yes,"Univariate linear regression, adverse events per person (Kim 2022 Table 4)",SRC01
+Intensity,0.07,-0.067,0.208,0.312,No,"Univariate linear regression, adverse events per person (Kim 2022 Table 4)",SRC01
+Frequency,0.083,-0.032,0.199,0.155,No,"Univariate linear regression, adverse events per person (Kim 2022 Table 4)",SRC01
+Pulse width,-0.129,-0.284,0.024,0.096,No,"Univariate linear regression, adverse events per person (Kim 2022 Table 4)",SRC01
+Stimulation side,-0.058,-0.23,0.114,0.501,No,"Univariate linear regression, adverse events per person (Kim 2022 Table 4)",SRC01
+Device type (specific taVNS device vs off-label),0.149,0.01,0.289,0.036,Yes,"Univariate linear regression, adverse events per person (Kim 2022 Table 4)",SRC01

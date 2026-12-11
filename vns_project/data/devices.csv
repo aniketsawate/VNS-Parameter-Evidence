@@ -1,0 +1,7 @@
+﻿device,manufacturer,site,waveform,frequency_hz,pulse_width_us,intensity,session_length,regulatory_status,n_studies_in_kim_2022,source_ids
+NEMOS,tVNS Technologies / Cerbomed (Germany),Auricular: cymba conchae (left ear),Rhythmic square pulses,25.0,250.0,Study-level 0.5 mA fixed or 0.2-3.1 mA titrated,4 h/day typical; 30 s ON / 30 s OFF,"CE mark: epilepsy, depression (2010), chronic pain (2012), anxiety (2019); not FDA cleared",22.0,SRC05;SRC01
+gammaCore,electroCore (USA),"Cervical: neck over vagus, hand-held","5 kHz sine-wave bursts, five 200 us pulses per burst, 25 Hz",25.0,200.0,"Voltage-controlled, 12-20 V reported in one study",60-120 s per dose,FDA: acute cluster headache (2017); acute migraine and adjunctive cluster prevention (2018),,SRC05;SRC15
+Parasym / SaluStim,Parasym Health (UK),Auricular: tragus (ear clip),NR,20.0,200.0,1 mA below discomfort threshold,1 h daily,NR,7.0,SRC05;SRC06;SRC01
+NET-1000 / NET-2000,Auri-Stim Medical (USA),"Auricular: both outer ear canals, four 3 mm electrodes crosswise",Rectangular unipolar,1.5,,Up to 0.6 mA (study 1); 0.13 mA (study 2),"15 min, once or twice daily, 2 weeks",NR,2.0,SRC05;SRC01
+TENS-200 / SDZ-IIB (Suzhou),Suzhou Medical Appliance (China),"Auricular: cymba conchae / concha, often bilateral",TENS,20.0,200.0,Adjustable; 1 mA fixed in some studies,"20-30 min, repeated sessions",NR,8.0,SRC01
+CM02 / STV02,"Cerbomed (Germany), earlier models",Auricular: outer ear canal / cymba conchae,Square pulses,25.0,250.0,0.5 mA fixed or 0.1-10 titrated,20-75 min sessions in cognition studies,NR,9.0,SRC01

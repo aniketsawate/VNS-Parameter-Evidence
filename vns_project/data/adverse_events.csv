@@ -1,0 +1,36 @@
+﻿adverse_event,n_events,incidence_per_100k_person_min_days,ci_low,ci_high,category,exposed_subjects,cumulative_exposure_min_days,source_id
+Ear pain,17,7.35,3.61,14.96,Local (ear/skin),1330,484812,SRC01
+Headache,21,7.01,3.49,14.06,Neurological / sensory,1330,484812,SRC01
+Tingling,10,6.91,3.28,14.55,Local (ear/skin),1330,484812,SRC01
+Dizziness,14,6.89,3.42,13.87,Neurological / sensory,1330,484812,SRC01
+Skin redness,8,6.89,3.33,14.26,Local (ear/skin),1330,484812,SRC01
+Fatigue,8,6.82,3.33,13.98,Systemic / other,1330,484812,SRC01
+Prickling,15,6.77,3.18,14.43,Local (ear/skin),1330,484812,SRC01
+Pressure,9,6.75,3.2,14.27,Local (ear/skin),1330,484812,SRC01
+Itching,11,6.75,3.18,14.32,Local (ear/skin),1330,484812,SRC01
+Unpleasant feeling,5,6.61,3.16,13.81,Local (ear/skin),1330,484812,SRC01
+Nausea,5,6.55,3.18,13.49,Systemic / other,1330,484812,SRC01
+Nasopharyngitis,10,6.51,3.19,13.28,Systemic / other,1330,484812,SRC01
+Vertigo,5,6.48,3.15,13.29,Neurological / sensory,1330,484812,SRC01
+Hospitalization,3,6.42,3.11,13.23,Serious (hospitalization),1330,484812,SRC01
+Insomnia,2,6.38,3.08,13.2,Systemic / other,1330,484812,SRC01
+Drowsiness,3,6.37,3.09,13.11,Neurological / sensory,1330,484812,SRC01
+Mood change,2,6.36,3.08,13.15,Systemic / other,1330,484812,SRC01
+Tinnitus,2,6.32,3.05,13.08,Neurological / sensory,1330,484812,SRC01
+Conjunctivitis,1,6.31,3.04,13.1,Systemic / other,1330,484812,SRC01
+Scotoma,1,6.31,3.04,13.1,Neurological / sensory,1330,484812,SRC01
+Floating body,1,6.31,3.04,13.1,Neurological / sensory,1330,484812,SRC01
+Desadaptation,1,6.31,3.04,13.1,Neurological / sensory,1330,484812,SRC01
+Hand pain,1,6.31,3.04,13.1,Systemic / other,1330,484812,SRC01
+Head full,1,6.31,3.04,13.09,Neurological / sensory,1330,484812,SRC01
+Diarrhea,2,6.3,3.05,13.03,Systemic / other,1330,484812,SRC01
+Hearing loss,1,6.29,3.04,13.06,Neurological / sensory,1330,484812,SRC01
+Neck pain,1,6.29,3.03,13.04,Systemic / other,1330,484812,SRC01
+Vibration,1,6.29,3.03,13.04,Local (ear/skin),1330,484812,SRC01
+Crimpling sensations,1,6.29,3.03,13.04,Local (ear/skin),1330,484812,SRC01
+Flashbacks,1,6.29,3.03,13.04,Neurological / sensory,1330,484812,SRC01
+Feeling of flaccidness,1,6.29,3.03,13.04,Neurological / sensory,1330,484812,SRC01
+Stinging,2,6.27,3.03,12.99,Local (ear/skin),1330,484812,SRC01
+Hoarseness,1,6.27,3.02,13.01,Systemic / other,1330,484812,SRC01
+Obstipation,1,6.27,3.02,13.01,Systemic / other,1330,484812,SRC01
+Skin irritation,2,6.26,3.02,12.97,Local (ear/skin),1330,484812,SRC01

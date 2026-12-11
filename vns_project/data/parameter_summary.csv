@@ -1,0 +1,35 @@
+﻿application,n_studies,parameter,most_common_value,n_uses,range_reported,source_id
+Animal models (invasive VNS),36,Pulse width,100 us,18.0,100 us - 4 ms,SRC02
+Animal models (invasive VNS),36,Frequency,30 Hz,20.0,2-300 Hz,SRC02
+Animal models (invasive VNS),36,Current,0.8 mA,18.0,0.2-10 mA,SRC02
+Animal models (invasive VNS),36,On/Off,500 ms ON,15.0,125 ms - 30 min ON / 17.5 s - 5 min OFF,SRC02
+Human epilepsy (invasive VNS),19,Pulse width,500 us,10.0,130-500 us,SRC02
+Human epilepsy (invasive VNS),19,Frequency,30 Hz,9.0,20-50 Hz,SRC02
+Human epilepsy (invasive VNS),19,Current,No common value,,0.25-3.75 mA,SRC02
+Human epilepsy (invasive VNS),19,On/Off,30 s / 5 min,7.0,7-120 s ON / 18 s - 60 min OFF,SRC02
+Human depression (invasive VNS),20,Pulse width,500 us,12.0,130-500 us,SRC02
+Human depression (invasive VNS),20,Frequency,20 Hz,13.0,1.5-30 Hz,SRC02
+Human depression (invasive VNS),20,Current,No common value,,0.13-6 mA,SRC02
+Human depression (invasive VNS),20,On/Off,30 s / 5 min,9.0,7 s - 30 min ON / 41-600 s OFF,SRC02
+Neuroplasticity & rehabilitation (invasive VNS),33,Pulse width,100 us,26.0,100-500 us,SRC02
+Neuroplasticity & rehabilitation (invasive VNS),33,Frequency,30 Hz,26.0,7.5-120 Hz,SRC02
+Neuroplasticity & rehabilitation (invasive VNS),33,Current,0.8 mA,25.0,0.2-3.2 mA,SRC02
+Neuroplasticity & rehabilitation (invasive VNS),33,On/Off,500 ms train,24.0,500 ms - 30 s ON / 29.5 s - 29.5 min OFF,SRC02
+"taVNS (auricular, all applications)",22,Pulse width,250 us,5.0,20-500 us,SRC02
+"taVNS (auricular, all applications)",22,Frequency,25 Hz,12.0,1-30 Hz,SRC02
+"taVNS (auricular, all applications)",22,Current,Supra-threshold,10.0,0.13-50 mA,SRC02
+"taVNS (auricular, all applications)",22,On/Off,30 s ON (variable OFF),9.0,0.5 s - 30 min ON / 30-270 s OFF,SRC02
+taVNS healthy participants (Matsuoka 2025),139,Frequency,"25 Hz (median, IQR 0)",100.0,1-100 Hz,SRC03
+taVNS healthy participants (Matsuoka 2025),139,Pulse width,"250 us (median, IQR 200-300)",38.0,50-500 us,SRC03
+taVNS healthy participants (Matsuoka 2025),139,Intensity setting,Below pain threshold,51.0,"Perceptual threshold (28), 200% perceptual (3), mild tingling (19), consistent intensity (36)",SRC03
+taVNS stroke patients (Matsuoka 2025),9,Frequency,"25 Hz (median, IQR 20-25)",4.0,20-30 Hz,SRC03
+taVNS stroke patients (Matsuoka 2025),9,Pulse width,300 us (median),5.0,100-500 us,SRC03
+taVNS Parkinson's disease (Matsuoka 2025),6,Frequency,25 Hz (median),3.0,20-100 Hz,SRC03
+taVNS Parkinson's disease (Matsuoka 2025),6,Pulse width,300 us (median),2.0,200-500 us,SRC03
+"taVNS safety review, all 177 studies (Kim 2022)",177,Frequency band,20-30 Hz,145.0,1-20 Hz in 24 studies,SRC01
+"taVNS safety review, all 177 studies (Kim 2022)",177,Pulse width band,0-250 us,80.0,300 us or more in 55 studies,SRC01
+"taVNS safety review, all 177 studies (Kim 2022)",177,Intensity setting,Adjustable,117.0,Defined (fixed) in 45 studies,SRC01
+"taVNS safety review, all 177 studies (Kim 2022)",177,Side,Unilateral,130.0,Bilateral in 18 studies,SRC01
+Auricular stimulation cardiovascular RCTs (Hua 2023),76,Frequency,25 Hz (median),,NR,SRC14
+Auricular stimulation cardiovascular RCTs (Hua 2023),76,Pulse width,250 us (median),,NR,SRC14
+Auricular stimulation cardiovascular RCTs (Hua 2023),76,Current,1.15 mA (median),,NR,SRC14

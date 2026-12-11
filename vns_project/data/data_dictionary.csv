@@ -1,0 +1,43 @@
+﻿table,column,meaning,cleaning_rule
+studies,study_id,Unique row id (S001...). One row = one study arm x one outcome.,Assigned by the builder script
+studies,first_author,First author surname as printed in the source review,Copied from source
+studies,year,Publication year,Copied; where reviews disagreed (Busch 2012/2013) the journal year is used and the note says so
+studies,condition,Population or disease studied,Copied
+studies,condition_group,"Broader grouping used for charts (Epilepsy, Depression, Stroke, Cardiology, Pain, ...)",Assigned by the analyst
+studies,population_type,Healthy / Patient / Animal,Assigned
+studies,design,Study design as reported,Copied
+studies,n_participants,Number of participants (or animals); empty when not reported,Copied
+studies,modality,"taVNS (ear), tcVNS (neck, non-invasive), Invasive VNS (implanted), Invasive VNS (animal)",Assigned from the source
+studies,site_detail,Exact stimulation site as reported,Copied
+studies,site_group,Cleaned site: Cymba conchae / Tragus / Ear canal / Triangular fossa / Cervical (neck) / ...,Derived from site_detail by keyword rule
+studies,side,Left / Right / Bilateral / NR,Copied
+studies,sham_control,Sham or control condition,Copied
+studies,device,Stimulator used,Copied
+studies,frequency_hz,"Cleaned numeric frequency. Empty when several values were tested and this row does not stand for one arm, or when not reported","Single value copied; '20-30' stored as midpoint 25 with the raw text kept in frequency_text; when the row stands for one arm of a multi-arm study, the arm's value is stored and the text lists the other values tested"
+studies,frequency_text,Raw frequency text from the source,Copied
+studies,pulse_width_us,Cleaned numeric pulse width in microseconds,Single value copied; '200-300' stored as 250 (midpoint) with raw text kept
+studies,pulse_width_text,Raw pulse width text,Copied
+studies,intensity_ma,Numeric current in mA only when a single value or a mean was reported; else empty,Ranges that only describe an allowed window are NOT converted to a number
+studies,intensity_text,Raw intensity text,Copied
+studies,intensity_method,How intensity was set: Fixed / Adjustable / Between perceptual and pain threshold / 200% perceptual threshold / Below pain threshold / Titrated to tolerance / Not reported,Assigned from the text
+studies,session_minutes,Length of one session in minutes; '50-55' stored as 52.5,"Copied; midpoint rule for ranges, raw range kept in session_minutes_text"
+studies,session_minutes_text,"Raw session text, filled only when a range was collapsed to a midpoint",Copied
+studies,n_sessions,"Number of sessions; '180 or 360' stored as 270 (midpoint); two different schedules ('20, 10') left empty","Copied; midpoint rule, raw text kept in n_sessions_text"
+studies,n_sessions_text,"Raw session-count text, filled only when a range or alternative was collapsed or left empty",Copied
+studies,minutes_total,session_minutes x n_sessions (total exposure),Derived
+studies,on_off_cycle,Duty cycle text,Copied
+studies,outcome_category,"Outcome family: Heart rate, HRV, Seizures, Depression, Motor function, Pain, ...",Assigned
+studies,outcome_measure,Specific measure,Copied
+studies,effect_direction,Improved / Positive effect / No effect / Mixed / NR. 'Improved' = clinical outcome better than control; 'Positive effect' = a measurable physiological/cognitive change in the expected direction,Assigned from the source text
+studies,is_positive,"1 if effect_direction is Improved or Positive effect, else 0",Derived
+studies,result_known,1 if effect_direction is not NR,Derived
+studies,result_note,Sentence with the numbers behind the result,Written from the source
+studies,adverse_events_reported,Yes / No / NR (whether the study reported on adverse events at all),Yes for every study in Kim 2022 Table 2 (that table only lists studies that reported AEs)
+studies,frequency_band,1-9 Hz (low) / 10-19 Hz / 20-30 Hz (standard) / >30 Hz (high),Derived from frequency_hz
+studies,pulse_width_band,<200 us / 200-300 us (standard) / >300 us,Derived from pulse_width_us
+studies,source_ids,"Source ids (see sources sheet), separated by ;",Assigned
+adverse_events,incidence_per_100k_person_min_days,"Pooled incidence per 100,000 person-minutes-days of stimulation (Kim 2022)",Copied
+adverse_events,n_events,Number of events of this type. The 35 rows sum to 170; the paper's printed Total row says 167 (an inconsistency inside the source),Copied
+safety_predictors,beta,Regression coefficient for adverse events per person (Kim 2022 Table 4),Copied
+parameter_summary,n_uses,How many studies used the most common value,Copied
+parameter_distribution,n_manuscripts,Number of healthy-participant manuscripts using each value (Matsuoka 2025 Table 3),Copied
